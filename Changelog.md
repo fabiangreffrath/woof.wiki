@@ -1,3 +1,34 @@
+## Woof! 10.0.3 is released on Jun 24, 2022.
+
+**New Features and Improvements**
+* Two-colored HUD widgets (as in Crispy Doom).
+
+**Bug Fixes**
+* Fix complevel vanilla scrollers.
+* Fix reload level during intermission.
+* Check if the lump can be a Doom patch in `R_GenerateLookup()`.
+* Fix `gcc-12 -O3` compiler warnings.
+* Only create autoload subdirectory relative to `D_DoomPrefDir()`.
+* Workaround for optimization bug in clang (taken from Eternity Engine, fixes
+  desync in competn/doom/fp2-3655.lmp and dmn01m909.lmp).
+
+## Woof! 10.0.0 is released on Jun 17, 2022.
+
+**Main Features**
+
+* Implement Crispy HUD as an alternative to Boom HUD.
+* Add mouselook implementation.
+* Stretch short skies (< 200 px height) optionally, else fill with a solid color (from Eternity Engine).
+* More demo playback QOL features (progress bar, `-skipsec`, fast-forward key).
+* Smooth diminishing lightning from Crispy Doom.
+* Gradual decrease/increase of gamma from Doom Retro (the old gamma levels are still available with the default F11 key).
+* Brightmaps for textures and sprites from Crispy Doom.
+* Add `woof-setup` multiplayer launcher with master server browser (from Chocolate Doom).
+* Add support for SMMU swirling flats.
+* Strict mode (sets compatibility and cosmetic settings according to DSDA rules).
+* Fix netgame level reload.
+* Fix uncapped mode in netgame (needs more testing).
+
 Woof! 9.0.0 is released on Feb 24, 2022.
 
 **Main Features**
