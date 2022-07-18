@@ -26,13 +26,13 @@ version.
 | -coop_spawns | Start single player game with items spawns as in cooperative netgame.  |
 | -dog | Enables a single helper dog.  |
 | -dogs &lt;n&gt; | Overrides the current number of helper dogs, setting it to n.  |
-| -episode &lt;n&gt; | Start playing on episode n (0-99)  |
+| -episode &lt;n&gt; | Start playing on episode n (1-99)  |
 | -fast | Monsters move faster.  |
 | -loadgame &lt;s&gt; | Load the game in slot s.  |
 | -nomonsters | Disable monsters.  |
 | -pistolstart | Enables automatic pistol starts on each level.  |
 | -respawn | Monsters respawn after being killed.  |
-| -skill &lt;skill&gt; | Set the game skill, 1-5 (1: easiest, 5: hardest). A skill of 0 disables all monsters.  |
+| -skill &lt;skill&gt; | Set the game skill, 1-5 (1: easiest, 5: hardest). A skill of 0 disables all monsters only in -complevel vanilla.  |
 | -speed &lt;n&gt; | Increase or decrease game speed, percentage of normal.  |
 | -turbo &lt;x&gt; | Turbo mode.  The player's speed is multiplied by x%.  If unspecified, x defaults to 200.  Values are rounded up to 10 and down to 400.  |
 | -warp &lt;x&gt; &lt;y&gt;\|&lt;xy&gt; | Start a game immediately, warping to ExMy (Doom 1) or MAPxy (Doom 2).  |
@@ -104,7 +104,7 @@ version.
 | -record &lt;demo&gt; | Record a demo named demo.lmp.  |
 | -recordfrom &lt;save&gt; &lt;demo&gt; | Records a demo starting from a saved game. It is the same as "-loadgame &lt;save&gt; -record &lt;demo&gt;". "-loadgame &lt;save&gt; -playdemo &lt;demo&gt;" plays back the demo starting from the saved game.  |
 | -shorttics | Play with low turning resolution to emulate demo recording.  |
-| -skipsec &lt;min:sec&gt; | Skip min:sec time during viewing of the demo. '-warp &lt;x&gt; -skipsec &lt;min:sec&gt;' will skip min:sec time on level x.  |
+| -skipsec &lt;min:sec&gt; | Skip min:sec time during viewing of the demo. "-warp &lt;x&gt; -skipsec &lt;min:sec&gt;" will skip min:sec time on level x.  |
 | -strict | Sets compatibility and cosmetic settings according to DSDA rules.  |
 | -timedemo &lt;demo&gt; | Play back the demo named demo.lmp, determining the framerate of the screen.  |
 
@@ -123,4 +123,5 @@ version.
 | Parameter | Description |
 | - | - |
 | -cdrom | Save configuration data and savegames in c:\doomdata, allowing play from CD.  (windows only) |
+| -nogui | Don't pop up a GUI dialog box to show the error message.  |
 
