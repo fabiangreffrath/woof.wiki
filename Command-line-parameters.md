@@ -1,3 +1,5 @@
+# Command line parameters
+
 This is a full list of the supported command line parameters. A number of
 additional parameters are supported in addition to those present in the DOS
 version.
@@ -102,7 +104,8 @@ version.
 | -maxdemo &lt;size&gt; | Sets the initial size of the demo recording buffer (KiB). This is no longer a hard limit, and the buffer will expand if the given limit is exceeded.  |
 | -playdemo &lt;demo&gt; | Play back the demo named demo.lmp.  |
 | -record &lt;demo&gt; | Record a demo named demo.lmp.  |
-| -recordfrom &lt;save&gt; &lt;demo&gt; | Records a demo starting from a saved game. It is the same as "-loadgame &lt;save&gt; -record &lt;demo&gt;". "-loadgame &lt;save&gt; -playdemo &lt;demo&gt;" plays back the demo starting from the saved game.  |
+| -recordfrom &lt;savenum&gt; &lt;demofile&gt; | Record a demo, loading from the given filename. Equivalent to -loadgame &lt;savenum&gt; -record &lt;demofile&gt;.  |
+| -recordfromto &lt;demofile1&gt; &lt;demofile2&gt; | Allows continuing &lt;demofile1&gt; after it ends or when the user presses the join demo key, the result getting saved as &lt;demofile2&gt;. Equivalent to -playdemo &lt;demofile1&gt; -record &lt;demofile2&gt;.  |
 | -shorttics | Play with low turning resolution to emulate demo recording.  |
 | -skipsec &lt;min:sec&gt; | Skip min:sec time during viewing of the demo. "-warp &lt;x&gt; -skipsec &lt;min:sec&gt;" will skip min:sec time on level x.  |
 | -strict | Sets compatibility and cosmetic settings according to DSDA rules.  |
