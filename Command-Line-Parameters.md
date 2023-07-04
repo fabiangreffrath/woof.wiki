@@ -45,11 +45,9 @@ version.
 | -2 | Double up the screen to 2x its normal size. Implies -window.  |
 | -3 | Triple up the screen to 3x its normal size. Implies -window.  |
 | -fullscreen | Run in fullscreen mode.  |
-| -hires | Enables 640x400 resolution for internal video buffer.  |
 | -noblit | Disable blitting the screen.  |
 | -nodraw | Disable rendering the screen entirely.  |
 | -nograbmouse | Don't grab the mouse when running in windowed mode.  |
-| -nohires | Enables original 320x200 resolution for internal video buffer.  |
 | -nouncapped | Disables uncapped framerate.  |
 | -uncapped | Enables uncapped framerate.  |
 | -window | Run in a window.  |
