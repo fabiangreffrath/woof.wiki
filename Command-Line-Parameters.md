@@ -90,7 +90,7 @@ version.
 | -dumptables &lt;wad&gt; | Allow writing generated lumps out as a WAD.  |
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
 | -nocheats | Ignore cheats in dehacked files.  |
-| -nodehlump | Avoid loading DEHACKED lumps embedded into WAD files.  |
+| -nodeh | Avoid loading DEHACKED lumps embedded into WAD files.  |
 | -nomapinfo | Disable UMAPINFO loading.  |
 | -nooptions | Avoid loading OPTIONS lumps embedded into WAD files.  |
 | -tranmap | Forces a (re-)building of the translucency and color translation tables.  |
