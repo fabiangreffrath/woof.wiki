@@ -88,6 +88,7 @@ version.
 | -dehout &lt;filename&gt; | Enables verbose dehacked parser logging.  |
 | -dumplumps &lt;wad&gt; | Allow writing predefined lumps out as a WAD.  |
 | -dumptables &lt;wad&gt; | Allow writing generated lumps out as a WAD.  |
+| -force_old_zdoom_nodes | Forces extended (non-GL) ZDoom nodes.  |
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
 | -nocheats | Ignore cheats in dehacked files.  |
 | -nodeh | Avoid loading DEHACKED lumps embedded into WAD files.  |
