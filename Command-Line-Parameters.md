@@ -16,6 +16,7 @@ version.
 | -nosound | Disable all sound output.  |
 | -save &lt;directory&gt; | Specify a path from which to load and save games. If the directory does not exist then it will automatically be created.  |
 | -shotdir &lt;directory&gt; | Specify a path to save screenshots. If the directory does not exist then it will automatically be created.  |
+| -verbose | Print debugging info with maximum verbosity.  |
 | -version | Print the program version and exit.  |
 
 ## Game start options
