@@ -128,6 +128,5 @@ version.
 
 | Parameter | Description |
 | - | - |
-| -cdrom | Save configuration data and savegames in c:\doomdata, allowing play from CD.  (windows only) |
 | -nogui | Don't pop up a GUI dialog box to show the error message.  |
 
