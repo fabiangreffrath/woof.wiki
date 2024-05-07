@@ -31,12 +31,15 @@ version.
 | -episode &lt;n&gt; | Start playing on episode n (1-99)  |
 | -fast | Monsters move faster.  |
 | -loadgame &lt;s&gt; | Load the game in slot s.  |
+| -nm | Alias to -skill 5.  |
+| -nomo | Alias to -nomonsters.  |
 | -nomonsters | Disable monsters.  |
 | -pistolstart | Enables automatic pistol starts on each level.  |
 | -respawn | Monsters respawn after being killed.  |
 | -skill &lt;skill&gt; | Set the game skill, 1-5 (1: easiest, 5: hardest). A skill of 0 disables all monsters only in -complevel vanilla.  |
 | -speed &lt;n&gt; | Increase or decrease game speed, percentage of normal.  |
 | -turbo &lt;x&gt; | Turbo mode.  The player's speed is multiplied by x%.  If unspecified, x defaults to 200.  Values are rounded up to 10 and down to 400.  |
+| -uv | Alias to -skill 4.  |
 | -warp &lt;x&gt; &lt;y&gt;\|&lt;xy&gt; | Start a game immediately, warping to ExMy (Doom 1) or MAPxy (Doom 2).  |
 
 ## Display options
@@ -83,8 +86,8 @@ version.
 
 | Parameter | Description |
 | - | - |
-| -bex &lt;files&gt; | Alias for -deh.  |
-| -bexout &lt;filename&gt; | Alias for -dehout.  |
+| -bex &lt;files&gt; | Alias to -deh.  |
+| -bexout &lt;filename&gt; | Alias to -dehout.  |
 | -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps.  |
 | -bsp | Forces rebuilding of nodes.  |
 | -deh &lt;files&gt; | Load the given dehacked/bex patch(es).  |
@@ -106,12 +109,12 @@ version.
 | -fastdemo &lt;demo&gt; | Plays the given demo as fast as possible.  |
 | -levelstat | Write level statistics upon exit to levelstat.txt  |
 | -longtics | Record a high resolution "Doom 1.91" demo.  |
-| -longtics | Play with low turning resolution to emulate demo recording.  |
 | -maxdemo &lt;size&gt; | Sets the initial size of the demo recording buffer (KiB). This is no longer a hard limit, and the buffer will expand if the given limit is exceeded.  |
 | -playdemo &lt;demo&gt; | Play back the demo named demo.lmp.  |
 | -record &lt;demo&gt; | Record a demo named demo.lmp.  |
 | -recordfrom &lt;s&gt; &lt;demo&gt; | Record a demo, loading from the given save slot. Equivalent to -loadgame &lt;s&gt; -record &lt;demo&gt;.  |
 | -recordfromto &lt;demo1&gt; &lt;demo2&gt; | Allows continuing &lt;demo1&gt; after it ends or when the user presses the join demo key, the result getting saved as &lt;demo2&gt;. Equivalent to -playdemo &lt;demo1&gt; -record &lt;demo2&gt;.  |
+| -shorttics | Play with low turning resolution to emulate demo recording.  |
 | -skipsec &lt;min:sec&gt; | Skip min:sec time during viewing of the demo. "-warp &lt;x&gt; -skipsec &lt;min:sec&gt;" will skip min:sec time on level x.  |
 | -strict | Sets compatibility and cosmetic settings according to DSDA rules.  |
 | -timedemo &lt;demo&gt; | Play back the demo named demo.lmp, determining the framerate of the screen.  |
@@ -120,6 +123,7 @@ version.
 
 | Parameter | Description |
 | - | - |
+| -cl &lt;version&gt; | Alias to -complevel.  |
 | -complevel &lt;version&gt; | Emulate a specific version of Doom/Boom/MBF. Valid values are "vanilla", "boom", "mbf", "mbf21".  |
 | -gameversion &lt;version&gt; | Emulate a specific version of Doom. Valid values are "1.9", "ultimate", "final", "chex". Implies -complevel vanilla.  |
 | -setmem &lt;version&gt; | Specify DOS version to emulate for NULL pointer dereference emulation.  Supported versions are: dos622, dos71, dosbox. The default is to emulate DOS 7.1 (Windows 98).  |
