@@ -30,7 +30,7 @@ The deadzone sliders show the current stick offset to help with identifying stic
 | Movement Deadzone | Decrease this value for finer control of movement, or increase it to prevent stick drift. |
 | Camera Deadzone | Decrease this value for finer control of turning and looking, or increase it to prevent stick drift. |
 | Rumble | Adjusts the intensity of controller vibration. |
-| Free Look | Enables looking up or down. Note: To actually fire up or down, enable [Direct Vertical Aiming](/images/gamepad_basic_direct_aiming.png). |
+| Free Look | Enables looking up or down. Note: To actually fire up or down, enable [Direct Vertical Aiming](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_basic_direct_aiming.png). |
 | Invert Look | Inverts the direction for looking up or down. |
 | Advanced Options | [See below](#advanced-options). |
 | Gyro Options | [See below](#gyro-options). |
@@ -50,9 +50,9 @@ Advanced options are located under Options > General > Gamepad > Advanced.
 | Name | Description |
 | --- | --- |
 | Stick Layout | Configuration for left and right analog sticks.<ul><li>**Off**: Disables analog sticks.</li><li>**Default**: Movement on left stick. Camera on right stick.</li><li>**Legacy**: Movement and camera are split between sticks.</li><li>**[Flick Stick](https://en.wikipedia.org/wiki/Flick_Stick)**: Movement on left stick. Point of view "flicks" to the direction the right stick is held.</li></ul>The "southpaw" options swap the left and right sticks. |
-| Flick Snap | (_Flick Stick_) Snaps the flick angle to fixed intervals. Note: Disabled in [Strict Mode](/images/gamepad_advanced_strict.png).<ul><li>**Off**: Disables angle snapping.</li><li>**4-Way**: Snaps to 90° intervals.</li><li>**8-Way**: Snaps to 45° intervals.</li></ul> |
+| Flick Snap | (_Flick Stick_) Snaps the flick angle to fixed intervals. Note: Disabled in [Strict Mode](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_advanced_strict.png).<ul><li>**Off**: Disables angle snapping.</li><li>**4-Way**: Snaps to 90° intervals.</li><li>**8-Way**: Snaps to 45° intervals.</li></ul> |
 | Flick Time | (_Flick Stick_) How long it takes to face a direction, in milliseconds, when tilting the stick. |
-| Movement Type | Prefer movement similar to modern games or prefer Doom's behavior.<ul><li>**Normalized**: Movement is mapped to a circle, limiting diagonal speed, similar to modern games.</li><li>**Faster Diagonals**: Movement is mapped to a square, emulating Doom's keyboard [straferunning](https://doomwiki.org/wiki/Straferunning).</li></ul> Note: For easier strafing, enable [Auto Strafe 50](/images/gamepad_advanced_auto_sr50.png). |
+| Movement Type | Prefer movement similar to modern games or prefer Doom's behavior.<ul><li>**Normalized**: Movement is mapped to a circle, limiting diagonal speed, similar to modern games.</li><li>**Faster Diagonals**: Movement is mapped to a square, emulating Doom's keyboard [straferunning](https://doomwiki.org/wiki/Straferunning).</li></ul> Note: For easier strafing, enable [Auto Strafe 50](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_advanced_auto_sr50.png). |
 | Forward Sensitivity | Increase this value for a more digital than analog forward/backward response. |
 | Strafe Sensitivity | Increase this value for a more digital than analog strafe response. |
 | Extra Turn Speed | How much extra turn speed to apply, in degrees per second, when the stick is fully tilted.
@@ -72,17 +72,17 @@ Gyro options are located under Options > General > Gamepad > Gyro. A DualShock 4
 | --- | --- |
 | Gyro Aiming | Enables gyro aiming. |
 | Gyro Space | How motion input is converted into turn and look rotations.<ul><li>**Local Turn**: Rotation is from the controller's point of view, regardless of whether the player is sitting or lying down. Best for handheld gaming.</li><li>**Player Turn**: Rotation is relative to the direction of gravity, providing more freedom of motion. Best for playing with a gamepad in front of a fixed screen.</li></ul>The "lean" options are for tilting the controller rather than turning it. |
-| Gyro Button Action | Controls the behavior of the [Gyro Button](/images/gamepad_gyro_binding.png).<ul><li>**None**: The gyro button does nothing.</li><li>**Disable Gyro**: Gyro input is disabled while holding the gyro button.</li><li>**Enable Gyro**: Gyro input is enabled while holding the gyro button.</li><li>**Invert**: Gyro input is inverted while holding the gyro button.</li></ul> |
+| Gyro Button Action | Controls the behavior of the [Gyro Button](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_gyro_binding.png).<ul><li>**None**: The gyro button does nothing.</li><li>**Disable Gyro**: Gyro input is disabled while holding the gyro button.</li><li>**Enable Gyro**: Gyro input is enabled while holding the gyro button.</li><li>**Invert**: Gyro input is inverted while holding the gyro button.</li></ul> |
 | Camera Stick Action | Forces gyro aiming off or on while using the camera stick, regardless of the gyro button action.<ul><li>**None**: Using the camera stick has no effect on gyro input.</li><li>**Disable Gyro**: Gyro input is disabled while using the camera stick.</li><li>**Enable Gyro**: Gyro input is enabled while using the camera stick.</li></ul> |
 | Turn Sensitivity | How quickly the view turns left or right. A value of 1.0 means one full rotation of the controller rotates the in-game view by 360 degrees. |
 | Look Sensitivity | How quickly the view looks up or down. |
 | Acceleration | Increases turn and look sensitivity when rotating the controller quickly. |
 | Steadying | How much filtering to apply when trying to keep the view still. Controls the strength of both the smoothing and tightening filters. |
-| Calibrate | Calibration steps:<ol><li>Place the controller on a flat, stable surface.</li><li>Press calibrate. Calibration [begins](/images/gamepad_gyro_calibrate1.png) after a brief delay.</li><li>Wait until the calibration is [complete](/images/gamepad_gyro_calibrate2.png).</li></ol>Calibrate the gyro at the start of a play session, when switching controllers, or whenever gyro drift is noticeable. Calibration data is saved to the configuration file and loaded when the game is launched. |
+| Calibrate | Calibration steps:<ol><li>Place the controller on a flat, stable surface.</li><li>Press calibrate. Calibration [begins](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_gyro_calibrate1.png) after a brief delay.</li><li>Wait until the calibration is [complete](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_gyro_calibrate2.png).</li></ol>Calibrate the gyro at the start of a play session, when switching controllers, or whenever gyro drift is noticeable. Calibration data is saved to the configuration file and loaded when the game is launched. |
 
 ## Custom Weapon Slots
 
-Custom weapon slots are located under Options > Weapons > Slots. Weapon switching behavior may vary slightly depending on the active [Compatibility Level](/images/gamepad_weapon_slots_complevel.png).
+Custom weapon slots are located under Options > Weapons > Slots. Weapon switching behavior may vary slightly depending on the active [Compatibility Level](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_weapon_slots_complevel.png).
 
 [[/images/gamepad_weapon_slots.png]]
 
@@ -90,8 +90,8 @@ In the above example, the chaingun is selected by tapping d-pad right once. The 
 
 | Name | Description |
 | --- | --- |
-| Enable Slots | Method for enabling weapon slots.<ul><li>**Off**: Disables weapon slots.</li><li>**Hold "Last"**: Weapon slots are selected by holding the [Last Weapon Button](/images/gamepad_weapon_slots_last_binding.png) and then pressing one of the weapon slot buttons. The last weapon button behaves normally when pressed quickly.</li><li>**Always On**: Weapon slots are selected by pressing the buttons directly.</li></ul> |
-| Select Slots | Button set used to select weapon slots.<ul><li>**D-Pad**: Up/Down/Left/Right selects weapon slots. The [Always On](/images/gamepad_weapon_slots_always_on.png) method is recommended with this option.</li><li>**Face Buttons**: North/South/West/East selects weapons slots. The [Hold "Last"](/images/gamepad_weapon_slots_hold_last.png) method is recommended with this option.</li><li>**1-4 Keys**: The weapon slots feature is primarily for controllers, but can also be used with a keyboard by pressing the 1-4 keys.</li></ul>Note: Some automap functions retain input priority over weapon slot selection. |
+| Enable Slots | Method for enabling weapon slots.<ul><li>**Off**: Disables weapon slots.</li><li>**Hold "Last"**: Weapon slots are selected by holding the [Last Weapon Button](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_weapon_slots_last_binding.png) and then pressing one of the weapon slot buttons. The last weapon button behaves normally when pressed quickly.</li><li>**Always On**: Weapon slots are selected by pressing the buttons directly.</li></ul> |
+| Select Slots | Button set used to select weapon slots.<ul><li>**D-Pad**: Up/Down/Left/Right selects weapon slots. The [Always On](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_weapon_slots_always_on.png) method is recommended with this option.</li><li>**Face Buttons**: North/South/West/East selects weapons slots. The [Hold "Last"](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_weapon_slots_hold_last.png) method is recommended with this option.</li><li>**1-4 Keys**: The weapon slots feature is primarily for controllers, but can also be used with a keyboard by pressing the 1-4 keys.</li></ul>Note: Some automap functions retain input priority over weapon slot selection. |
 | Button Name 1st/2nd/3rd | One of four weapon slots, with up to three weapons per slot. |
 
 ## Configuration File
