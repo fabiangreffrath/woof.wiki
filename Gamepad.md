@@ -17,11 +17,11 @@ Contents:
 
 Basic options are located under Options > General > Gamepad.
 
-![](/images/gamepad_basic.png)
+[[/images/gamepad_basic.png]]
 
 The deadzone sliders show the current stick offset to help with identifying stick drift.
 
-![](/images/gamepad_basic_deadzone_indicator.png)
+[[/images/gamepad_basic_deadzone_indicator.png]]
 
 | Name | Description |
 | --- | --- |
@@ -39,13 +39,13 @@ The deadzone sliders show the current stick offset to help with identifying stic
 
 Advanced options are located under Options > General > Gamepad > Advanced.
 
-![](/images/gamepad_advanced.png)
+[[/images/gamepad_advanced.png]]
 
 [Interactive Demo: Response Curves and Deadzones](https://ceski-1.github.io/response-curves/index.html)  
-[![](/images/gamepad_advanced_response_curve.png)](https://ceski-1.github.io/response-curves/index.html)
+[[[/images/gamepad_advanced_response_curve.png]]](https://ceski-1.github.io/response-curves/index.html)
 
 [Interactive Demo: Movement Types](https://ceski-1.github.io/response-curves/movement.html)  
-    [![](/images/gamepad_advanced_movement.png)](https://ceski-1.github.io/response-curves/movement.html)
+    [[[/images/gamepad_advanced_movement.png]]](https://ceski-1.github.io/response-curves/movement.html)
 
 | Name | Description |
 | --- | --- |
@@ -63,10 +63,10 @@ Advanced options are located under Options > General > Gamepad > Advanced.
 
 Gyro options are located under Options > General > Gamepad > Gyro. A DualShock 4 (PS4) or DualSense (PS5) controller is recommended for gyro aiming.
 
-![](/images/gamepad_gyro.png)
+[[/images/gamepad_gyro.png]]
 
 [Interactive Demo: Gyro Acceleration](https://ceski-1.github.io/response-curves/gyro.html)  
-[![](/images/gamepad_gyro_acceleration.png)](https://ceski-1.github.io/response-curves/gyro.html)
+[[[/images/gamepad_gyro_acceleration.png]]](https://ceski-1.github.io/response-curves/gyro.html)
 
 | Name | Description |
 | --- | --- |
@@ -84,7 +84,7 @@ Gyro options are located under Options > General > Gamepad > Gyro. A DualShock 4
 
 Custom weapon slots are located under Options > Weapons > Slots. Weapon switching behavior may vary slightly depending on the active [Compatibility Level](/images/gamepad_weapon_slots_complevel.png).
 
-![](/images/gamepad_weapon_slots.png)
+[[/images/gamepad_weapon_slots.png]]
 
 In the above example, the chaingun is selected by tapping d-pad right once. The BFG is selected by tapping d-pad left twice, skipping the plasma gun.
 
