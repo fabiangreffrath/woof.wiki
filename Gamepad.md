@@ -172,6 +172,8 @@ Some options are located only in the configuration file. Below is a complete lis
 | gyro_smooth_threshold | 30 | 0 | 100 | Gyro steadying: smoothing threshold (0 = Off; 100 = 10.0 degrees/second) |
 | gyro_smooth_time | 125 | 0 | 500 | Gyro steadying: smoothing time [milliseconds] |
 | gyro_tightening | 30 | 0 | 100 | Gyro steadying: tightening threshold (0 = Off; 100 = 10.0 degrees/second)
+| gyro_invert_turn | 0 | 0 | 1 | Invert gyro turn axis |
+| gyro_invert_look | 0 | 0 | 1 | Invert gyro look axis |
 | gyro_calibration_a | 0 | - | - | Accelerometer calibration |
 | gyro_calibration_x | 0 | - | - | Gyro calibration (x-axis) |
 | gyro_calibration_y | 0 | - | - | Gyro calibration (y-axis) |
