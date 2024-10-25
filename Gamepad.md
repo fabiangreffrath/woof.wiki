@@ -76,7 +76,9 @@ Gyro options are located under Options > General > Gamepad > Gyro. A DualShock 4
 | Camera Stick Action | Forces gyro aiming off or on while using the camera stick, regardless of the gyro button action.<ul><li>**None**: Using the camera stick has no effect on gyro input.</li><li>**Disable Gyro**: Gyro input is disabled while using the camera stick.</li><li>**Enable Gyro**: Gyro input is enabled while using the camera stick.</li></ul> |
 | Turn Sensitivity | How quickly the view turns left or right. A value of 1.0 means one full rotation of the controller rotates the in-game view by 360 degrees. |
 | Look Sensitivity | How quickly the view looks up or down. |
-| Acceleration | Increases turn and look sensitivity when rotating the controller quickly. |
+| Acceleration | Multiplier that increases turn and look sensitivity when rotating the controller quickly. Acceleration is applied linearly, ramping up from the lower to upper threshold. |
+| Lower Threshold | The lower input threshold, in degrees per second, from which acceleration starts ramping up towards the upper threshold. |
+| Upper Threshold | The upper input threshold, in degrees per second, at which full acceleration is applied. |
 | Steadying | How much filtering to apply when trying to keep the view still. Controls the strength of both the smoothing and tightening filters. |
 | Calibrate | Calibration steps:<ol><li>Place the controller on a flat, stable surface.</li><li>Press calibrate. Calibration [begins](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_gyro_calibrate1.png) after a brief delay.</li><li>Wait until the calibration is [complete](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_gyro_calibrate2.png).</li></ol>Calibrate the gyro at the start of a play session, when switching controllers, or whenever gyro drift is noticeable. Calibration data is saved to the configuration file and loaded when the game is launched. |
 
@@ -164,14 +166,14 @@ Some options are located only in the configuration file. Below is a complete lis
 | gyro_space | 2 | 0 | 3 | Gyro space (0 = Local Turn; 1 = Local Lean; 2 = Player Turn; 3 = Player Lean) |
 | gyro_button_action | 2 | 0 | 3 | Gyro button action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro; 3 = Invert) |
 | gyro_stick_action | 0 | 0 | 2 | Camera stick action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro) |
-| gyro_turn_sensitivity | 10 | 0 | 100 | Gyro turn sensitivity (0 = 0.0x; 100 = 10.0x) |
-| gyro_look_sensitivity | 10 | 0 | 100 | Gyro look sensitivity (0 = 0.0x; 100 = 10.0x) |
-| gyro_acceleration | 20 | 10 | 40 | Gyro acceleration multiplier (10 = 1.0x; 40 = 4.0x) |
-| gyro_accel_min_threshold | 0 | 0 | 200 | Lower threshold for applying gyro acceleration [degrees/second] |
-| gyro_accel_max_threshold | 75 | 0 | 200 | Upper threshold for applying gyro acceleration [degrees/second] |
-| gyro_smooth_threshold | 30 | 0 | 100 | Gyro steadying: smoothing threshold (0 = Off; 100 = 10.0 degrees/second) |
+| gyro_turn_sensitivity | 25 | 0 | 200 | Gyro turn sensitivity (0 = 0.0x; 200 = 20.0x) |
+| gyro_look_sensitivity | 25 | 0 | 200 | Gyro look sensitivity (0 = 0.0x; 200 = 20.0x) |
+| gyro_acceleration | 10 | 10 | 200 | Gyro acceleration multiplier (10 = 1.0x; 200 = 20.0x) |
+| gyro_accel_min_threshold | 0 | 0 | 300 | Lower threshold for applying gyro acceleration [degrees/second] |
+| gyro_accel_max_threshold | 75 | 0 | 300 | Upper threshold for applying gyro acceleration [degrees/second] |
+| gyro_smooth_threshold | 30 | 0 | 500 | Gyro steadying: smoothing threshold (0 = Off; 500 = 50.0 degrees/second) |
 | gyro_smooth_time | 125 | 0 | 500 | Gyro steadying: smoothing time [milliseconds] |
-| gyro_tightening | 30 | 0 | 100 | Gyro steadying: tightening threshold (0 = Off; 100 = 10.0 degrees/second)
+| gyro_tightening | 30 | 0 | 500 | Gyro steadying: tightening threshold (0 = Off; 500 = 50.0 degrees/second)
 | gyro_invert_turn | 0 | 0 | 1 | Invert gyro turn axis |
 | gyro_invert_look | 0 | 0 | 1 | Invert gyro look axis |
 | gyro_calibration_a | 0 | - | - | Accelerometer calibration |
