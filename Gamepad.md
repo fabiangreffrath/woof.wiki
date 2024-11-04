@@ -71,7 +71,7 @@ Gyro options are located under Options > General > Gamepad > Gyro. A DualShock 4
 | Name | Description |
 | --- | --- |
 | Gyro Aiming | Enables gyro aiming. |
-| Gyro Space | How motion input is converted into turn and look rotations.<ul><li>**Local Turn**: Rotation is from the controller's point of view, regardless of whether the player is sitting or lying down. Best for handheld gaming.</li><li>**Player Turn**: Rotation is relative to the direction of gravity, providing more freedom of motion. Best for playing with a gamepad in front of a fixed screen.</li></ul>The "lean" options are for tilting the controller rather than turning it. |
+| Gyro Space | How motion input is converted into turn and look rotations.<ul><li>**Local**: Rotation is from the controller's point of view. Best for handheld gaming.</li><li>**Player**: Rotation is relative to the direction of gravity. Best for playing with a gamepad in front of a fixed screen.</li></ul> |
 | Gyro Button Action | Controls the behavior of the [Gyro Button](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_gyro_binding.png).<ul><li>**None**: The gyro button does nothing.</li><li>**Disable Gyro**: Gyro input is disabled while holding the gyro button.</li><li>**Enable Gyro**: Gyro input is enabled while holding the gyro button.</li><li>**Invert**: Gyro input is inverted while holding the gyro button.</li></ul> |
 | Camera Stick Action | Forces gyro aiming off or on while using the camera stick, regardless of the gyro button action.<ul><li>**None**: Using the camera stick has no effect on gyro input.</li><li>**Disable Gyro**: Gyro input is disabled while using the camera stick.</li><li>**Enable Gyro**: Gyro input is enabled while using the camera stick.</li></ul> |
 | Turn Sensitivity | How quickly the view turns left or right. A value of 1.0 means one full rotation of the controller rotates the in-game view by 360 degrees. |
@@ -163,7 +163,8 @@ Some options are located only in the configuration file. Below is a complete lis
 | --- | ---: | ---: | ---: | --- |
 | input_gyro | tptouch, lt | - | - | Gyro button |
 | gyro_enable | 0 | 0 | 1 | Enable gamepad gyro aiming |
-| gyro_space | 2 | 0 | 3 | Gyro space (0 = Local Turn; 1 = Local Lean; 2 = Player Turn; 3 = Player Lean) |
+| gyro_space | 1 | 0 | 1 | Gyro space (0 = Local; 1 = Player) |
+| gyro_local_roll | 1 | 0 | 2 | Local gyro space uses roll (0 = Off; 1 = On; 2 = Invert) |
 | gyro_button_action | 2 | 0 | 3 | Gyro button action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro; 3 = Invert) |
 | gyro_stick_action | 0 | 0 | 2 | Camera stick action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro) |
 | gyro_turn_sensitivity | 25 | 0 | 200 | Gyro turn sensitivity (0 = 0.0x; 200 = 20.0x) |
@@ -174,8 +175,6 @@ Some options are located only in the configuration file. Below is a complete lis
 | gyro_smooth_threshold | 30 | 0 | 500 | Gyro steadying: smoothing threshold (0 = Off; 500 = 50.0 degrees/second) |
 | gyro_smooth_time | 125 | 0 | 500 | Gyro steadying: smoothing time [milliseconds] |
 | gyro_tightening | 30 | 0 | 500 | Gyro steadying: tightening threshold (0 = Off; 500 = 50.0 degrees/second)
-| gyro_invert_turn | 0 | 0 | 1 | Invert gyro turn axis |
-| gyro_invert_look | 0 | 0 | 1 | Invert gyro look axis |
 | gyro_calibration_a | 0 | - | - | Accelerometer calibration |
 | gyro_calibration_x | 0 | - | - | Gyro calibration (x-axis) |
 | gyro_calibration_y | 0 | - | - | Gyro calibration (y-axis) |
