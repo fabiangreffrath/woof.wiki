@@ -106,7 +106,7 @@ Some options are located only in the configuration file. Below is a complete lis
 | joy_enable | 1 | 0 | 1 | Enable gamepad |
 | joy_platform | 0 | 0 | 6 | Gamepad platform (0 = Auto; 1 = Xbox 360; 2 = Xbox One/Series; 3 = Playstation 3; 4 = Playstation 4; 5 = Playstation 5; 6 = Switch)  |
 | menu_help | 1 | 0 | 3 | Menu help (0 = Off; 1 = Auto; 2 = Always Keyboard; 3 = Always Gamepad) |
-| joy_rumble | 0 | 0 | 10 | Rumble intensity (0 = Off; 10 = 100%) |
+| joy_rumble | 5 | 0 | 10 | Rumble intensity (0 = Off; 10 = 100%) |
 | joy_stick_layout | 1 | 0 | 6 | Analog stick layout (0 = Off; 1 = Default; 2 = Southpaw; 3 = Legacy; 4 = Legacy Southpaw; 5 = Flick Stick; 6 = Flick Stick Southpaw) |
 | joy_invert_forward | 0 | 0 | 1 | Invert forward axis |
 | joy_invert_strafe | 0 | 0 | 1 | Invert strafe axis |
