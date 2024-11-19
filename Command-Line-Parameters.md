@@ -30,7 +30,7 @@ version.
 | -dogs &lt;n&gt; | Overrides the current number of helper dogs, setting it to n.  |
 | -episode &lt;n&gt; | Start playing on episode n (1-99)  |
 | -fast | Monsters move faster.  |
-| -loadgame &lt;s&gt; | Load the game in slot s.  |
+| -loadgame &lt;ps&gt; | Load the game on page p (0-7) in slot s (0-7). Use 255 to load an auto save.  |
 | -nm | Alias to -skill 5.  |
 | -nomo | Alias to -nomonsters.  |
 | -nomonsters | Disable monsters.  |
