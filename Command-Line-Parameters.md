@@ -97,6 +97,7 @@ version.
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
 | -nocheats | Ignore cheats in dehacked files.  |
 | -nodeh | Avoid loading DEHACKED lumps embedded into WAD files.  |
+| -noextras | Disable auto-loading of extars.wad file.  |
 | -nomapinfo | Disable UMAPINFO loading.  |
 | -nooptions | Avoid loading OPTIONS lumps embedded into WAD files.  |
 | -tranmap | Forces a (re-)building of the translucency and color translation tables.  |
