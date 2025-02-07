@@ -2,16 +2,18 @@
 
 Woof! provides native MIDI support via WinMM for Windows, ALSA for Linux, and Core MIDI for macOS.
 
-### Configuration
+### Configuration File
 
-The following config keys are located in `woof.cfg`:
+The following native MIDI options are located in `woof.cfg`. The default values are recommended for most users.
 
-| Key | Value | Description |
-| --- | --- | --- |
-| `midi_complevel` | `0` Vanilla<br>`1` <b>Standard</b><br>`2` Full | Compatibility level. "Vanilla" emulates Doom's DMX driver. "Standard" emulates Microsoft GS Wavetable Synth. "Full" sends all MIDI messages. |
-| `midi_reset_type` | `0` No SysEx<br>`1` <b>General MIDI</b><br>`2` Roland GS<br>`3` Yamaha XG | Reset type. "No SysEx" is a partial reset for devices that don't support the others. |
-| `midi_reset_delay` | `-1` <b>Auto</b><br>`0` to `2000` ms | Delay after reset. Hardware devices require time to execute a reset. If the first few notes of a song are cut off, try increasing this value. |
-| `midi_ctf` | `0` Disable<br>`1` <b>Enable</b> | Emulate Roland SC-55 capital tone fallback (CTF). Attempts to fix incorrectly written songs that cause missing notes, pianos sounds, or silence. |
+| Name | Default | Min | Max | Description |
+| --- | --- | --- | --- | -- |
+| midi_complevel | 1 | 0 | 2 | Compatibility level (0 = Vanilla; 1 = Standard; 2 = Full). "Vanilla" emulates Doom's DMX driver. "Standard" emulates Microsoft GS Wavetable Synth. "Full" sends all MIDI messages. |
+| midi_reset_type | 1 | 0 | 3 | Reset type (0 = No SysEx; 1 = GM; 2 = GS; 3 = XG). "No SysEx" is a partial reset for devices that don't support SysEx messages. |
+| midi_reset_delay | -1 | -1 | 2000 | Delay after reset (-1 = Auto; 0 = None; 1-2000 = Milliseconds). Hardware devices require time to execute a reset. If the first few notes of a song are cut off, try increasing this value. |
+| midi_ctf | 1 | 0 | 1 | Fix invalid instruments by emulating SC-55 capital tone fallback (CTF). This may help with missing notes, pianos sounds, or silence caused by incorrectly written songs.
+| midi_sysex_volume | 0 | 0 | 1 | Use SysEx messages to control volume. Useful for real or emulated hardware MIDI devices when making adjustments to the above options. |
+| midi_gain | 0 | -20 | 0 | Gain [dB] adjustment for native MIDI only. Does not affect other music types. |
 
 ### Legend
 
@@ -142,5 +144,5 @@ The following config keys are located in `woof.cfg`:
 | 127 | 0x7F | Poly Mode On (Mono Mode Off) | :x: | :heavy_check_mark: | :heavy_check_mark: |
 
 #### Notes
-1. Soft Pedal (CC#67), Reverb Send Level (CC#91), and Chorus Send Level (CC#93) are not supported by Microsoft GS Wavetable Synth but are included at Standard compatibility level to match Vanilla and Full.
-2. RPG Maker Loop conflicts with EMIDI: Track Exclusion (CC#111 for both). An RPG Maker loop point will function only if no EMIDI events are found in the MIDI file.
+1. "Soft Pedal" (CC#67), "Reverb Send Level" (CC#91), and "Chorus Send Level" (CC#93) are not supported by Microsoft GS Wavetable Synth.
+2. "RPG Maker Loop" conflicts with "EMIDI: Track Exclusion" (CC#111 for both). An RPG Maker loop point will function only if no EMIDI events are found in the MIDI file.
