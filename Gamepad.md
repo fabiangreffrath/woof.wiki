@@ -72,7 +72,7 @@ Gyro options are located under Options > General > Gamepad > Gyro. A DualShock 4
 | --- | --- |
 | Gyro Aiming | Enables gyro aiming. |
 | Gyro Space | How motion input is converted into turn and look rotations.<ul><li>**Local**: Turning and looking are from the controller's point of view. Best for handheld gaming.</li><li>**Player**: Turning is relative to the direction of gravity. Looking is from the controller's point of view. Best for playing with a gamepad in front of a fixed screen.</li></ul> |
-| Gyro Button Action | Controls the behavior of the [Gyro Button](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_gyro_binding.png).<ul><li>**None**: The gyro button does nothing.</li><li>**Disable Gyro**: Gyro input is disabled while holding the gyro button.</li><li>**Enable Gyro**: Gyro input is enabled while holding the gyro button.</li><li>**Invert**: Gyro input is inverted while holding the gyro button.</li></ul> |
+| Gyro Button Action | Controls the behavior of the [Gyro Button](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_gyro_binding.png).<ul><li>**None**: The gyro button does nothing.</li><li>**Disable Gyro**: Gyro input is disabled while holding the gyro button.</li><li>**Enable Gyro**: Gyro input is enabled while holding the gyro button.</li><li>**Invert Gyro**: Gyro input is inverted while holding the gyro button.</li><li>**Reset Camera**: Press gyro button to reset camera vertically.</li><li>**Reset / Disable Gyro**: Tap gyro button to reset camera. Hold gyro button to disable gyro input.</li><li>**Reset / Enable Gyro**: Tap gyro button to reset camera. Hold gyro button to enable gyro input.</li><li>**Reset / Invert Gyro**: Tap gyro button to reset camera. Hold gyro button to invert gyro input.</li></ul> |
 | Camera Stick Action | Forces gyro aiming off or on while using the camera stick, regardless of the gyro button action.<ul><li>**None**: Using the camera stick has no effect on gyro input.</li><li>**Disable Gyro**: Gyro input is disabled while using the camera stick.</li><li>**Enable Gyro**: Gyro input is enabled while using the camera stick.</li></ul> |
 | Turn Sensitivity | How quickly the view turns left or right. A value of 1.0 means one full rotation of the controller rotates the in-game view by 360 degrees. |
 | Look Sensitivity | How quickly the view looks up or down. |
@@ -166,7 +166,7 @@ Some options are located only in the configuration file. Below is a complete lis
 | gyro_enable | 0 | 0 | 1 | Enable gamepad gyro aiming |
 | gyro_space | 1 | 0 | 1 | Gyro space (0 = Local; 1 = Player) |
 | gyro_local_roll | 1 | 0 | 2 | Local gyro space uses roll (0 = Off; 1 = On; 2 = Invert) |
-| gyro_button_action | 2 | 0 | 3 | Gyro button action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro; 3 = Invert) |
+| gyro_button_action | 2 | 0 | 3 | Gyro button action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro; 3 = Invert Gyro; 4 = Reset Camera; 5 = Reset / Disable Gyro; 6 = Reset / Enable Gyro; 7 = Reset / Invert Gyro) |
 | gyro_stick_action | 0 | 0 | 2 | Camera stick action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro) |
 | gyro_turn_sensitivity | 25 | 0 | 200 | Gyro turn sensitivity (0 = 0.0x; 200 = 20.0x) |
 | gyro_look_sensitivity | 25 | 0 | 200 | Gyro look sensitivity (0 = 0.0x; 200 = 20.0x) |
