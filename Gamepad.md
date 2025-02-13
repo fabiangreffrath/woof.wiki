@@ -25,13 +25,14 @@ The deadzone sliders show the current stick offset to help with identifying stic
 
 | Name | Description |
 | --- | --- |
+| Device | Currently active gamepad. |
 | Turn Speed | How quickly the view turns left or right in degrees per second. |
 | Look Speed | How quickly the view looks up or down in degrees per second. |
+| Free Look | Enables looking up or down. Note: To actually fire up or down, enable [Direct Vertical Aiming](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_basic_direct_aiming.png). |
+| Invert Look | Inverts the direction for looking up or down. |
 | Movement Deadzone | Decrease this value for finer control of movement, or increase it to prevent stick drift. |
 | Camera Deadzone | Decrease this value for finer control of turning and looking, or increase it to prevent stick drift. |
 | Rumble | Adjusts the intensity of controller vibration. |
-| Free Look | Enables looking up or down. Note: To actually fire up or down, enable [Direct Vertical Aiming](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_basic_direct_aiming.png). |
-| Invert Look | Inverts the direction for looking up or down. |
 | Advanced Options | [See below](#advanced-options). |
 | Gyro Options | [See below](#gyro-options). |
 
@@ -104,6 +105,7 @@ Some options are located only in the configuration file. Below is a complete lis
 | Name | Default | Min | Max | Description |
 | --- | ---: | ---: | ---: | --- |
 | joy_enable | 1 | 0 | 1 | Enable gamepad |
+| joy_device | 1 | 0 | - | Gamepad device (do not modify) |
 | joy_platform | 0 | 0 | 6 | Gamepad platform (0 = Auto; 1 = Xbox 360; 2 = Xbox One/Series; 3 = Playstation 3; 4 = Playstation 4; 5 = Playstation 5; 6 = Switch)  |
 | menu_help | 1 | 0 | 3 | Menu help (0 = Off; 1 = Auto; 2 = Always Keyboard; 3 = Always Gamepad) |
 | joy_rumble | 5 | 0 | 10 | Rumble intensity (0 = Off; 10 = 100%) |
