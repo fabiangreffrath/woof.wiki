@@ -166,7 +166,7 @@ Some options are located only in the configuration file. Below is a complete lis
 | gyro_enable | 0 | 0 | 1 | Enable gamepad gyro aiming |
 | gyro_space | 1 | 0 | 1 | Gyro space (0 = Local; 1 = Player) |
 | gyro_local_roll | 1 | 0 | 2 | Local gyro space uses roll (0 = Off; 1 = On; 2 = Invert) |
-| gyro_button_action | 2 | 0 | 3 | Gyro button action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro; 3 = Invert Gyro; 4 = Reset Camera; 5 = Reset / Disable Gyro; 6 = Reset / Enable Gyro; 7 = Reset / Invert Gyro) |
+| gyro_button_action | 2 | 0 | 7 | Gyro button action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro; 3 = Invert Gyro; 4 = Reset Camera; 5 = Reset / Disable Gyro; 6 = Reset / Enable Gyro; 7 = Reset / Invert Gyro) |
 | gyro_stick_action | 0 | 0 | 2 | Camera stick action (0 = None; 1 = Disable Gyro; 2 = Enable Gyro) |
 | gyro_turn_sensitivity | 25 | 0 | 200 | Gyro turn sensitivity (0 = 0.0x; 200 = 20.0x) |
 | gyro_look_sensitivity | 25 | 0 | 200 | Gyro look sensitivity (0 = 0.0x; 200 = 20.0x) |
