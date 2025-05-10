@@ -166,7 +166,7 @@ Woof! launches Doom II by default. To launch other games, use the `-iwad` comman
 
 ## Config Directory
 
-- The config directory is `$XDG_DATA_HOME/woof` or `$HOME/.local/share/woof`
+- The config directory is `$XDG_DATA_HOME/woof` or `$HOME/.local/share/woof`.
 - The data directories `autoload`, `savegames`, and `soundfonts` are in the same location.
 - The config file has the same file name as the AppImage. If the AppImage is named `woof.appimage`, then the config file is `woof.cfg`.
 
