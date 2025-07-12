@@ -44,7 +44,7 @@ Align elements according to the widescreen layout offset.
 The new `translucency` boolean field enables rendering elements with a global transparency map defined by the Boom standard.
 
 ## New element conditions
-Some of the new conditions have a second parameter (a new optional "parm2" field).
+Some of the new conditions have a second parameter (a new optional `param2` field).
 
 |Type|Description
 |--|--|
