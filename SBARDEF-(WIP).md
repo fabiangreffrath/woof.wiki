@@ -44,6 +44,8 @@ Align elements according to the widescreen layout offset.
 The new `translucency` boolean field enables rendering elements with a global transparency map defined by the Boom standard.
 
 ## New element conditions
+Some of the new conditions have a second parameter (a new optional "parm2" field).
+
 |Type|Description
 |--|--|
 |19|Whether the automap mode is equal to the flags defined by **param**.
@@ -62,10 +64,14 @@ The new `translucency` boolean field enables rendering elements with a global tr
 |32|Whether selected weapon's ammo is less than the value defined by **param**.
 |33|Whether selected weapon's ammo percentage is greater than or equal to value defined by **param**.
 |34|Whether selected weapon's ammo percentage is less than the value defined by **param**.
-|35|Whether widescreen mode is enabled or disabled defined by **param**.
-|36|Whether current episode is equal the value defined by **param**.
-|37|Whether current level is greater than or equal to value defined by **param**.
-|38|Whether current level is less than value defined by **param**.
+|35|Whether ammo is greater than or equal to the value defined by **param**. The ammo type is defined by **param2**.
+|36|Whether ammo is less than the value defined by **param**. The ammo type is defined by **param2**.
+|37|Whether ammo percentage is greater than or equal to value defined by **param**. The ammo type is defined by **param2**.
+|38|Whether ammo percentage is less than the value defined by **param**. The ammo type is defined by **param2**.
+|39|Whether widescreen mode is enabled or disabled defined by **param**.
+|40|Whether current episode is equal the value defined by **param**.
+|41|Whether current level is greater than or equal to value defined by **param**.
+|42|Whether current level is less than value defined by **param**.
 
 Automap mode flags:
 |Flag|Description
