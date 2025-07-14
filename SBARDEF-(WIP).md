@@ -1,5 +1,5 @@
 ## JSON lump
-Technically, all additions are compatible with the version 1.0.0 parsers. However, due to the "widgets" concept, we updated the version to 1.1.0. More on widgets later.
+The version has been updated to "1.1.0".
 
 ## Selecting status bars to render
 Woof supports unlimited number of `statusbar`  definitions.
@@ -80,13 +80,13 @@ Automap mode flags:
 |0x02|Automap overlay is enabled
 |0x04|Automap is disabled
 
-## Widget element
-The concept of a separate HUD no longer exists. All HUD elements are now defined in the SBARDEF lump, including the classic Doom "message line" widget.
+## Component element
+The concept of a separate HUD no longer exists. All HUD elements are now defined in the SBARDEF lump, including the classic Doom "message line".
 
-`widget`
+`component`
 | Name|Type|Description
 |--|--|--|
-|type|integer|One of the values matching the type enumeration described in the wiget section.
+|type|string|String matching the type described in the component section.
 |x|integer|The virtual x position of this element.
 |y|integer|The virtual y position of this element.
 |alignment|bitfield|The alignment of this element’s rendered graphics.
@@ -98,20 +98,20 @@ The concept of a separate HUD no longer exists. All HUD elements are now defined
 |conditions|array of `condition`|A series of conditions to meet to render both this and all child elements. Can be null; an array length of 0 is considered an error condition.
 |children|array of `sbarelem`|An array of child elements. Can be null; an array length of 0 is considered an error condition.
 
-The widget type has following values:
+The component type has following values:
 |Type|Description
 |--|--|
-|0|Kills/Secrets/Items widget from DSDA-Doom
-|1|Level time
-|2|Player coordinates widget from Boom
-|3|FPS widget
-|4|"IDRATE" cheat widget from PrBoom+
-|5|Command history widget from DSDA-Doom
-|6|Speedometer
-|7|Message line
-|8|Level name announce line
-|9|Multiplayer chat
-|10|Level title line
+|"stat_totals"|Kills/Secrets/Items totals from DSDA-Doom
+|"time"|Level time
+|"coordinates"|Player coordinates from Boom
+|"fps_counter"|FPS counter
+|"render_stats"|"IDRATE" cheat from PrBoom+
+|"command_history"|Command history from DSDA-Doom
+|"speedometer"|Speedometer
+|"message"|Message line
+|"announce_level_title"|Level name announce line
+|"chat"|Multiplayer chat
+|"level_title"|Level title line
 
 ## Carousel element
 This is a weapon carousel HUD element compatible with Unity and KEX ports.
