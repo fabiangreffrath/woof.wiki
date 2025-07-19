@@ -168,7 +168,7 @@ Woof! launches Doom II by default. To launch other games, use the `-iwad` comman
 
 - The config directory is `$XDG_DATA_HOME/woof` or `$HOME/.local/share/woof`.
 - The data directories `autoload`, `savegames`, and `soundfonts` are in the same location.
-- The config file has the same file name as the AppImage. If the AppImage is named `woof.appimage`, then the config file is `woof.cfg`.
+- The config file is `woof.cfg`.
 
     [[/images/setup_linux_02.png]]
 
@@ -269,7 +269,7 @@ Woof! launches Doom II by default. To launch other games, use the `-iwad` comman
 
 ### Other Controllers
 
-When using other controllers, such as a DualSense or Switch Pro controller, configure the `Steam Input Override` to preference. Select `Disable Steam Input` to give Woof! direct access the controller. Otherwise, leave it at the default setting.
+When using other controllers, such as a DualSense or Switch Pro controller, configure the `Steam Input Override` to preference. Select `Disable Steam Input` to give Woof! direct access to the controller. Otherwise, leave it at the default setting.
 
 [[/images/setup_steam_deck_13.png]]
 
