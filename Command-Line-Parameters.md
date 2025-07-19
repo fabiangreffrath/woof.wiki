@@ -116,7 +116,7 @@ version.
 | -recordfromto &lt;demo1&gt; &lt;demo2&gt; | Allows continuing &lt;demo1&gt; after it ends or when the user presses the join demo key, the result getting saved as &lt;demo2&gt;. Equivalent to -playdemo &lt;demo1&gt; -record &lt;demo2&gt;.  |
 | -shorttics | Play with low turning resolution to emulate demo recording.  |
 | -skipsec &lt;min:sec&gt; | Skip min:sec time during viewing of the demo. "-warp &lt;x&gt; -skipsec &lt;min:sec&gt;" will skip min:sec time on level x.  |
-| -strict | Sets compatibility and cosmetic settings according to DSDA rules.  |
+| -tas | Lifts strict mode restrictions according to DSDA rules.  |
 | -timedemo &lt;demo&gt; | Play back the demo named demo.lmp, determining the framerate of the screen.  |
 
 ## Compatibility
