@@ -121,13 +121,13 @@ Woof! launches Doom II by default. To launch other games, use the `-iwad` comman
 
 ## Installation
 
-1. Go to [Releases](https://github.com/fabiangreffrath/woof/releases) and download `Woof-#.#.#-Linux.appimage`.
-2. Rename the file to `woof.appimage` (or simply `woof`).
+1. Go to [Releases](https://github.com/fabiangreffrath/woof/releases) and download `Woof-#.#.#-Linux.AppImage`.
+2. Rename the file to `woof.AppImage` (or simply `woof`).
 3. [Make it executable](https://discourse.appimage.org/t/how-to-run-an-appimage/80).
 
     [[/images/setup_linux_01.png]]
 
-4. Start the game by double-clicking the file or typing `./woof.appimage` in a terminal.
+4. Start the game by double-clicking the file or typing `./woof.AppImage` in a terminal.
 
 ## Game Data
 
@@ -161,7 +161,7 @@ $HOME/.local/share/games/doom
 
 Woof! launches Doom II by default. To launch other games, use the `-iwad` command line parameter. Example:
 ```
-./woof.appimage -iwad DOOM.WAD
+./woof.AppImage -iwad DOOM.WAD
 ```
 
 ## Config Directory
@@ -229,10 +229,10 @@ Woof! launches Doom II by default. To launch other games, use the `-iwad` comman
 
         [[/images/setup_steam_deck_05.png]]
 
-    - Click `Browse...` and select `woof.appimage`.
+    - Click `Browse...` and select `woof.AppImage`.
     - Click `Add Selected Programs`.
 
-2. A shortcut to `woof.appimage` will appear in the Steam library.
+2. A shortcut to `woof.AppImage` will appear in the Steam library.
     - Right-click the shortcut and select `Properties...`.
 
         [[/images/setup_steam_deck_06.png]]
