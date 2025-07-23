@@ -28,7 +28,7 @@ The deadzone sliders show the current stick offset to help with identifying stic
 | Device | Currently active gamepad. |
 | Turn Speed | How quickly the view turns left or right in degrees per second. |
 | Look Speed | How quickly the view looks up or down in degrees per second. |
-| Free Look | Enables looking up or down. Note: To actually fire up or down, enable [Direct Vertical Aiming](https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_basic_direct_aiming.png). |
+| Free Look | Controls free look behavior. <ul><li>**Off**: Disables looking up or down. Auto-aiming is enabled.</li><li>**Auto-Aim**: Enables looking up or down. Auto-aiming is enabled.</li><li>**Direct Aim**: Enables looking up or down. Auto-aiming is disabled.</li></ul> |
 | Invert Look | Inverts the direction for looking up or down. |
 | Movement Deadzone | Decrease this value for finer control of movement, or increase it to prevent stick drift. |
 | Camera Deadzone | Decrease this value for finer control of turning and looking, or increase it to prevent stick drift. |
@@ -114,7 +114,7 @@ Some options are located only in the configuration file. Below is a complete lis
 | joy_invert_strafe | 0 | 0 | 1 | Invert strafe axis |
 | joy_invert_turn | 0 | 0 | 1 | Invert turn axis |
 | joy_invert_look | 0 | 0 | 1 | Invert look axis |
-| padlook | 0 | 0 | 1 | Padlook |
+| freelook | 0 | 0 | 1 | Free look |
 | direct_vertical_aiming | 0 | 0 | 1 | Direct vertical aiming |
 | input_freelook| NONE | - | - | Toggle free look |
 
