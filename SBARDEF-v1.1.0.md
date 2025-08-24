@@ -43,6 +43,17 @@ Align elements according to the widescreen layout offset.
 ## Element translucency
 The new `translucency` boolean field enables rendering elements with a global transparency map defined by the Boom standard.
 
+## Support for "image cropping" on graphical elements
+The `graphic`, `face`, and `facebg` element types now support the following optional fields for image cropping:
+
+| Name | Type | Description
+|--|--|--|
+| width | integer | The width, in pixels, of the crop rectangle.
+| height | integer | The height, in pixels, of the crop rectangle.
+| leftoffset | integer | The horizontal offset from the patch left edge to begin cropping.
+| topoffset | integer | The vertical offset from the patch top edge to begin cropping.
+| midoffset | integer | A horizontal offset from the patch horizontal center point. This is useful for centering crops on patches of variable width (e.g., the wide version of the STBAR).
+
 ## New element conditions
 Some of the new conditions have a second parameter (a new optional `param2` field).
 
@@ -84,7 +95,7 @@ Automap mode flags:
 The concept of a separate HUD no longer exists. All HUD elements are now defined in the SBARDEF lump, including the classic Doom "message line".
 
 `component`
-| Name|Type|Description
+|Name|Type|Description
 |--|--|--|
 |type|string|String matching the type described in the component section.
 |x|integer|The virtual x position of this element.
@@ -125,5 +136,5 @@ This is a weapon carousel HUD element compatible with Unity and KEX ports.
 |tranmap|string|The name of a transparency map lump to resolve. Can be null.
 |translation|string|The name of a translation to resolve. Can be null.
 |translucency|boolean|Enable global translucency.
-|conditions|array of `condition`|A series of conditions to meet to render both this |and all child elements. Can be null; an array length of 0 is considered an error |condition.
+|conditions|array of `condition`|A series of conditions to meet to render both this and all child elements. Can be null; an array length of 0 is considered an error condition.
 |children|array of `sbarelem`|An array of child elements. Can be null; an array length of 0 is considered an error condition.
