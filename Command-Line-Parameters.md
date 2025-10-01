@@ -100,6 +100,7 @@ version.
 | -noextras | Disable auto-loading of extars.wad file.  |
 | -nomapinfo | Disable UMAPINFO loading.  |
 | -nooptions | Avoid loading OPTIONS lumps embedded into WAD files.  |
+| -reject_pad_with_ff | Pad the remaining REJECT table space with 0xff.  |
 | -tranmap | Forces a (re-)building of the translucency and color translation tables.  |
 
 ## Demo options
