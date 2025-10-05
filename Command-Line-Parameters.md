@@ -89,6 +89,7 @@ version.
 | -bex &lt;files&gt; | Alias to -deh.  |
 | -bexout &lt;filename&gt; | Alias to -dehout.  |
 | -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps.  |
+| -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps. [FG] always rebuild too short blockmaps  |
 | -bsp | Forces rebuilding of nodes.  |
 | -deh &lt;files&gt; | Load the given dehacked/bex patch(es).  |
 | -dehout &lt;filename&gt; | Enables verbose dehacked parser logging.  |
