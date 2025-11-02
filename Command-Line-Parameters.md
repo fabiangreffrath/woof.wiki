@@ -93,7 +93,7 @@ version.
 | -bsp | Forces rebuilding of nodes.  |
 | -deh &lt;files&gt; | Load the given dehacked/bex patch(es).  |
 | -dehout &lt;filename&gt; | Enables verbose dehacked parser logging.  |
-| -dumptranmap &lt;name&gt; | Dump tranmap lump.  |
+| -dumptranmap | Dumps translucency tables for all alpha values (0-99)  |
 | -force_old_zdoom_nodes | Forces extended (non-GL) ZDoom nodes.  |
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
 | -nocheats | Ignore cheats in dehacked files.  |
@@ -102,7 +102,7 @@ version.
 | -nomapinfo | Disable UMAPINFO loading.  |
 | -nooptions | Avoid loading OPTIONS lumps embedded into WAD files.  |
 | -reject_pad_with_ff | Pad the remaining REJECT table space with 0xff.  |
-| -tranmap | Forces a (re-)building of the translucency and color translation tables.  |
+| -tranmap | Forces the (re-)building of the translucency table.  |
 
 ## Demo options
 
