@@ -89,11 +89,10 @@ version.
 | -bex &lt;files&gt; | Alias to -deh.  |
 | -bexout &lt;filename&gt; | Alias to -dehout.  |
 | -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps.  |
-| -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps. [FG] always rebuild too short blockmaps  |
 | -bsp | Forces rebuilding of nodes.  |
 | -deh &lt;files&gt; | Load the given dehacked/bex patch(es).  |
 | -dehout &lt;filename&gt; | Enables verbose dehacked parser logging.  |
-| -dumptranmap | Dumps translucency tables for all alpha values (0-99)  |
+| -dumptranmap &lt;name&gt; | Dump tranmap lump.  |
 | -force_old_zdoom_nodes | Forces extended (non-GL) ZDoom nodes.  |
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
 | -nocheats | Ignore cheats in dehacked files.  |
@@ -101,8 +100,7 @@ version.
 | -noextras | Disable auto-loading of extars.wad file.  |
 | -nomapinfo | Disable UMAPINFO loading.  |
 | -nooptions | Avoid loading OPTIONS lumps embedded into WAD files.  |
-| -reject_pad_with_ff | Pad the remaining REJECT table space with 0xff.  |
-| -tranmap | Forces the (re-)building of the translucency table.  |
+| -tranmap | Forces a (re-)building of the translucency and color translation tables.  |
 
 ## Demo options
 
@@ -118,7 +116,7 @@ version.
 | -recordfromto &lt;demo1&gt; &lt;demo2&gt; | Allows continuing &lt;demo1&gt; after it ends or when the user presses the join demo key, the result getting saved as &lt;demo2&gt;. Equivalent to -playdemo &lt;demo1&gt; -record &lt;demo2&gt;.  |
 | -shorttics | Play with low turning resolution to emulate demo recording.  |
 | -skipsec &lt;min:sec&gt; | Skip min:sec time during viewing of the demo. "-warp &lt;x&gt; -skipsec &lt;min:sec&gt;" will skip min:sec time on level x.  |
-| -tas | Lifts strict mode restrictions according to DSDA rules.  |
+| -strict | Sets compatibility and cosmetic settings according to DSDA rules.  |
 | -timedemo &lt;demo&gt; | Play back the demo named demo.lmp, determining the framerate of the screen.  |
 
 ## Compatibility
