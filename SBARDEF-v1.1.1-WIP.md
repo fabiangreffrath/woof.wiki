@@ -46,15 +46,16 @@ Align elements according to the widescreen layout offset.
 The new `translucency` boolean field enables rendering elements with a global transparency map defined by the Boom standard.
 
 ## Support for "image cropping" on graphical elements (WIP)
-The `graphic`, `face`, and `facebg` element types now support the following optional fields for image cropping:
+The `graphic`, `face` and `facebg` element types can have an optional `crop` object with the following optional fields:
 
+`crop`
 | Name | Type | Description
 |--|--|--|
 | `width` | integer | The width, in pixels, of the crop rectangle.
 | `height` | integer | The height, in pixels, of the crop rectangle.
-| `leftoffset` | integer | The horizontal offset from the patch left edge to begin cropping.
-| `topoffset` | integer | The vertical offset from the patch top edge to begin cropping.
-| `midoffset` | integer | A horizontal offset from the patch horizontal center point. This is useful for centering crops on patches of variable width (e.g., the wide version of the STBAR).
+| `left` | integer | The horizontal offset from the patch left edge to begin cropping.
+| `top` | integer | The vertical offset from the patch top edge to begin cropping.
+| `center` | boolean | The `left` and `top` offsets are calculated from the center of the patch.
 
 ## New element conditions
 Some of the new conditions have a second parameter (a new optional `param2` field).
