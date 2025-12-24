@@ -1,5 +1,5 @@
 ## JSON lump
-The version has been updated to "1.1.0".
+The version has been updated to "1.1.1".
 
 ## Selecting status bars to render
 Woof supports unlimited number of `statusbar`  definitions.
@@ -31,19 +31,21 @@ Alignment flags were undocumented in SBARDEF 0.99.2 spec.
 | `0x00` | Vertical top
 | `0x04` | Vertical middle
 | `0x08` | Vertical bottom
+| `0x10` | Ignore left patch offset
+| `0x20` | Ignore top patch offset
 
 ### New alignment flags: 
 Align elements according to the widescreen layout offset.
 
 | Flag| Description
 |--|--|
-| `0x10` | Move the element to the left in widescreen mode.
-| `0x20` | Move the element to the right in widescreen mode.
+| `0x40` | Move the element to the left in widescreen mode.
+| `0x80` | Move the element to the right in widescreen mode.
 
 ## Element translucency
 The new `translucency` boolean field enables rendering elements with a global transparency map defined by the Boom standard.
 
-## Support for "image cropping" on graphical elements
+## Support for "image cropping" on graphical elements (WIP)
 The `graphic`, `face`, and `facebg` element types now support the following optional fields for image cropping:
 
 | Name | Type | Description
@@ -92,7 +94,7 @@ Automap mode flags:
 | `0x04` | Automap is disabled.
 
 ## Component element
-The concept of a separate HUD no longer exists. All HUD elements are now defined in the SBARDEF lump, including the classic Doom "message line".
+The concept of a separate HUD no longer exists. All HUD elements are now defined in the SBARDEF lump, including the classic Doom "message line". HUD components always use 320x200 fullscreen virtual resolution.
 
 `component`
 | Name | Type | Description
