@@ -141,3 +141,12 @@ This is a weapon carousel HUD element compatible with Unity and KEX ports.
 | `translucency` | boolean | Enable global translucency.
 | `conditions` | array of `condition`| A series of conditions to meet to render both this and all child elements. Can be null; an array length of 0 is considered an error condition.
 | `children` | array of `sbarelem`| An array of child elements. Can be null; an array length of 0 is considered an error condition.
+
+## Version history
+
+* v1.1.1
+  - Add two missed alignment flags that ignore patch offsets. Changed values for widescreen alignment flags.
+  - Rewrite the experimental "image cropping" feature. Introduce the `crop` object.
+  - Clarify that HUD components always use the fullscreen virtual resolution.
+* v1.1.0 Initial version
+
