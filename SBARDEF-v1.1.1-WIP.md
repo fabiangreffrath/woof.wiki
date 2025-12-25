@@ -58,8 +58,17 @@ The `graphic`, `face` and `facebg` element types can have an optional `crop` obj
 | `center` | boolean | The `left` and `top` offsets are calculated from the center of the patch.
 
 ## New element conditions
-Some of the new conditions have a second parameter (a new optional `param2` field).
+Add new optional parameters to `condition` object:
 
+`condition`
+| Name | Type | Description
+|--|--|--|
+| `"condition"` | enum | The type of condition to resolve, as described by the table in the "Element conditions" section.
+| `"param"` | integer | A parameter as described for each condition type.
+| `"param2"` | integer | Optional parameter for some conditions.
+| `"params"` | string | String parameter.
+
+New conditions:
 | Type | Description
 |--|--|
 | `19` | Whether the automap mode is equal to the flags defined by **param**.
@@ -86,6 +95,8 @@ Some of the new conditions have a second parameter (a new optional `param2` fiel
 | `40` | Whether current episode is equal the value defined by **param**.
 | `41` | Whether current level is greater than or equal to value defined by **param**.
 | `42` | Whether current level is less than value defined by **param**.
+| `43` | Whether the patch is empty. The patch name is defined by the **params**.
+| `44` | Whether the patch is not empty. The patch name is defined by the **params**.
 
 Automap mode flags:
 | Flag | Description
@@ -148,5 +159,6 @@ This is a weapon carousel HUD element compatible with Unity and KEX ports.
   - Add two missed alignment flags that ignore patch offsets. Changed values for widescreen alignment flags.
   - Rewrite the experimental "image cropping" feature. Introduce the `crop` object.
   - Clarify that HUD components always use the fullscreen virtual resolution.
+  - Add conditions 43 and 44 to check whether the patch is empty.
 * v1.1.0 Initial version
 
