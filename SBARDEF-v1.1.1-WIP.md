@@ -66,14 +66,14 @@ Add new optional parameters to `condition` object:
 | `"condition"` | enum | The type of condition to resolve, as described by the table in the "Element conditions" section.
 | `"param"` | integer | A parameter as described for each condition type.
 | `"param2"` | integer | Optional parameter for some conditions.
-| `"params"` | string | String parameter.
+| `"param_string"` | string | String parameter.
 
 New conditions:
 | Type | Description
 |--|--|
 | `19` | Whether the automap mode is equal to the flags defined by **param**.
-| `20` | Whether widget is enabled is equal to type defined by **param**.
-| `21` | Whether widget type is disabled defined by **param**.
+| `20` | Whether widget type is enabled defined by **param_string**.
+| `21` | Whether widget type is disabled defined by **param_string**.
 | `22` | Whether the weapon defined by **param** is not owned.
 | `23` | Whether health is greater than or equal to value defined by **param**.
 | `24` | Whether health is less than the value defined by **param**.
@@ -95,8 +95,8 @@ New conditions:
 | `40` | Whether current episode is equal the value defined by **param**.
 | `41` | Whether current level is greater than or equal to value defined by **param**.
 | `42` | Whether current level is less than value defined by **param**.
-| `43` | Whether the patch is empty. The patch name is defined by the **params**.
-| `44` | Whether the patch is not empty. The patch name is defined by the **params**.
+| `43` | Whether the patch is empty. The patch name is defined by the **param_string**.
+| `44` | Whether the patch is not empty. The patch name is defined by the **param_string**.
 
 Automap mode flags:
 | Flag | Description
@@ -160,5 +160,6 @@ This is a weapon carousel HUD element compatible with Unity and KEX ports.
   - Rewrite the experimental "image cropping" feature. Introduce the `crop` object.
   - Clarify that HUD components always use the fullscreen virtual resolution.
   - Add conditions 43 and 44 to check whether the patch is empty.
+  - Update conditions 20 and 21.
 * v1.1.0 Initial version
 
