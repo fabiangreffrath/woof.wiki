@@ -1,8 +1,8 @@
 ## JSON lump
-The version has been updated to "1.1.1".
+The version has been updated to "1.2.0".
 
 ## Selecting status bars to render
-Woof supports unlimited number of `statusbar`  definitions.
+Support unlimited number of `statusbar` definitions.
 
 ## HUD fonts
 The Doom HUD font contains a total of 95 glyphs, which represent the ASCII characters from `!` to `_` .
@@ -42,10 +42,25 @@ Align elements according to the widescreen layout offset.
 | `0x40` | Move the element to the left in widescreen mode.
 | `0x80` | Move the element to the right in widescreen mode.
 
+## List of elements
+A container for dynamically positioning child elements. Automatically calculates the width and height for each element tree and arranges them sequentially in either a vertical or horizontal layout.
+
+`list` 
+| Name | Type | Description |
+|--|--|--|
+| `x` | integer | The virtual X position relative to the parent container.
+| `y` | integer | The virtual Y position relative to the parent container.
+| `alignment` | bitfield | The alignment of this element's rendered graphics.
+| `conditions` | array of `condition`| A series of conditions to meet to render both this and all child elements. Can be null; an array length of 0 is considered an error condition.
+| `children` | array of `sbarelem`| An array of child elements. Can be null; an array length of 0 is considered an error condition.
+| `horizontal` | boolean | If `true`, children are positioned horizontally. Default: `false` (vertical).
+| `reverse` | boolean | If `true`, child elements are placed in reverse order.
+| `spacing` | integer | The gap (in pixels) between child elements.
+
 ## Element translucency
 The new `translucency` boolean field enables rendering elements with a global transparency map defined by the Boom standard.
 
-## Support for "image cropping" on graphical elements (WIP)
+## Support for "image cropping" on graphical elements
 The `graphic`, `face` and `facebg` element types can have an optional `crop` object with the following optional fields:
 
 `crop`
@@ -56,6 +71,11 @@ The `graphic`, `face` and `facebg` element types can have an optional `crop` obj
 | `left` | integer | The horizontal offset from the patch left edge to begin cropping.
 | `top` | integer | The vertical offset from the patch top edge to begin cropping.
 | `center` | boolean | The `left` and `top` offsets are calculated from the center of the patch.
+
+## New `number` types
+8 - current player’s kills  
+9 - current player’s items  
+10 - current player’s secrets
 
 ## New element conditions
 Add new optional parameters to `condition` object:
@@ -72,8 +92,8 @@ New conditions:
 | Type | Description
 |--|--|
 | `19` | Whether the automap mode is equal to the flags defined by **param**.
-| `20` | Whether widget type is enabled defined by **param_string**.
-| `21` | Whether widget type is disabled defined by **param_string**.
+| `20` | Whether component type is enabled defined by **param_string**.
+| `21` | Whether component type is disabled defined by **param_string**.
 | `22` | Whether the weapon defined by **param** is not owned.
 | `23` | Whether health is greater than or equal to value defined by **param**.
 | `24` | Whether health is less than the value defined by **param**.
@@ -105,6 +125,30 @@ Automap mode flags:
 | `0x02` | Automap overlay is enabled.
 | `0x04` | Automap is disabled.
 
+## String element
+
+`string`
+|Name|Type|Description
+|--|--|--|
+| `x` | integer | The virtual x position of this element.
+| `y` | integer | The virtual y position of this element.
+| `alignment` | bitfield | The alignment of this element’s rendered graphics.
+| `tranmap` | string | The name of a transparency map lump to resolve. Can be null.
+| `translation` | string | The name of a translation to resolve. Can be null.
+| `translucency` | boolean | Enable global translucency.
+| `conditions` | array of `condition`| A series of conditions to meet to render both this and all child elements. Can be null; an array length of 0 is considered an error condition.
+| `children` | array of `sbarelem`| An array of child elements. Can be null; an array length of 0 is considered an error condition.
+| `type` | integer | One of the values matching the type enumeration described in the string types section.
+| `data` | string | Custom string if `type` is 0, null otherwise.
+| `font` | string | The name of the hud font to render this string with.
+
+
+### String types
+0 - custom string  
+1 - current level title (from UMAPINFO), vanilla title if UMAPINFO is not avaible  
+2 - current level label (from UMAPINFO)  
+3 - current level author (from UMAPINFO)  
+
 ## Component element
 The concept of a separate HUD no longer exists. All HUD elements are now defined in the SBARDEF lump, including the classic Doom "message line". HUD components always use 320x200 fullscreen virtual resolution.
 
@@ -130,7 +174,7 @@ The component type has following values:
 | `"time"` | Level time
 | `"coordinates"` | Player coordinates from Boom
 | `"fps_counter"` | FPS counter
-| `"render_stats"` |" IDRATE" cheat from PrBoom+
+| `"render_stats"` |"IDRATE" cheat from PrBoom+
 | `"command_history"` | Command history from DSDA-Doom
 | `"speedometer"` | Speedometer
 | `"message"` | Message line
@@ -153,13 +197,20 @@ This is a weapon carousel HUD element compatible with Unity and KEX ports.
 | `conditions` | array of `condition`| A series of conditions to meet to render both this and all child elements. Can be null; an array length of 0 is considered an error condition.
 | `children` | array of `sbarelem`| An array of child elements. Can be null; an array length of 0 is considered an error condition.
 
-## Version history
+## Version History
 
-* v1.1.1
-  - Add two missed alignment flags that ignore patch offsets. Changed values for widescreen alignment flags.
-  - Rewrite the experimental "image cropping" feature. Introduce the `crop` object.
-  - Clarify that HUD components always use the fullscreen virtual resolution.
-  - Add conditions 43 and 44 to check whether the patch is empty.
-  - Update conditions 20 and 21.
-* v1.1.0 Initial version
+### v1.2.0
+- Added the `list` container for dynamic positioning of child elements.
+- Added the `string` element.
+- Added new `number` types for kills, items, and secrets.
 
+### v1.1.1
+- Added two previously missing alignment flags that ignore patch offsets.
+- Updated values for widescreen alignment flags.
+- Rewrote the experimental "image cropping" feature and introduced the `crop` object.
+- Clarified that HUD components always use fullscreen virtual resolution.
+- Added conditions 43 and 44 to check whether a patch is empty.
+- Updated conditions 20 and 21.
+
+### v1.1.0
+- Initial version.
