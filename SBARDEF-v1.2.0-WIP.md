@@ -48,13 +48,13 @@ A container for dynamically positioning child elements. Automatically calculates
 `list` 
 | Name | Type | Description |
 |--|--|--|
-| `x` | integer | The virtual X position relative to the parent container.
-| `y` | integer | The virtual Y position relative to the parent container.
+| `x` | integer | The virtual x position of this element.
+| `y` | integer | The virtual y position of this element.
 | `alignment` | bitfield | The alignment of this element's rendered graphics.
 | `conditions` | array of `condition`| A series of conditions to meet to render both this and all child elements. Can be null; an array length of 0 is considered an error condition.
 | `children` | array of `sbarelem`| An array of child elements. Can be null; an array length of 0 is considered an error condition.
-| `horizontal` | boolean | If `true`, children are positioned horizontally. Default: `false` (vertical).
-| `reverse` | boolean | If `true`, child elements are placed in reverse order.
+| `horizontal` | boolean | If `true`, child elements are positioned horizontally. Default: `false` (vertical).
+| `reverse` | boolean | If `true`, child elements are drawn in opposite direction.
 | `spacing` | integer | The gap (in pixels) between child elements.
 
 ## Element translucency
@@ -75,7 +75,22 @@ The `graphic`, `face` and `facebg` element types can have an optional `crop` obj
 ## New `number` types
 8 - current player’s kills  
 9 - current player’s items  
-10 - current player’s secrets
+10 - current player’s secrets  
+11 - current player's kills percentage  
+12 - current player's items percentage  
+13 - current player's secrets percentage  
+14 - maximum kills  
+15 - maximum items  
+16 - maximum secrets  
+17 - current player's powerup duration for powerup type specified by **param**  
+
+### Powerup types
+0 - invulnerability  
+1 - berserk  
+2 - partial invisibility  
+3 - radiation shielding suit  
+4 - computer area map  
+5 - light amplification goggles
 
 ## New element conditions
 Add new optional parameters to `condition` object:
@@ -117,6 +132,22 @@ New conditions:
 | `42` | Whether current level is less than value defined by **param**.
 | `43` | Whether the patch is empty. The patch name is defined by the **param_string**.
 | `44` | Whether the patch is not empty. The patch name is defined by the **param_string**.
+| `45` | Whether kills is less than value defined by **param**.
+| `46` | Whether kills is greater than or equal to value defined by **param**.
+| `47` | Whether items is less than value defined by **param**.
+| `48` | Whether items is greater than or equal to value defined by **param**.
+| `49` | Whether secrets is less than value defined by **param**.
+| `50` | Whether secrets is greater than or equal to value defined by **param**.
+| `51` | Whether kills percentage is less than value defined by **param**.
+| `52` | Whether kills percentage is greater than or equal to value defined by **param**.
+| `53` | Whether items percentage is less than value defined by **param**.
+| `54` | Whether items percentage is greater than or equal to value defined by **param**.
+| `55` | Whether secrets percentage is less than value defined by **param**.
+| `56` | Whether secrets percentage is greater than or equal to value defined by **param**.
+| `57` | Whether remaining powerup duration is less than value defined by **param**. Powerup type defined by **param2**.
+| `58` | Whether remaining powerup duration is greater than or equal to value defined by **param**. Powerup type defined by **param2**.
+| `59` | Whether remaining powerup duration percentage is less than value defined by **param**. Powerup type defined by **param2**.
+| `60` | Whether remaining powerup duration percentage is greater than or equal to value defined by **param**. Powerup type defined by **param2**.
 
 Automap mode flags:
 | Flag | Description
@@ -203,6 +234,8 @@ This is a weapon carousel HUD element compatible with Unity and KEX ports.
 - Added the `list` container for dynamic positioning of child elements.
 - Added the `string` element.
 - Added new `number` types for kills, items, and secrets.
+- Added new conditions for kills, items, secrets and powerups.
+- Added new `number` type for powerup duration.
 
 ### v1.1.1
 - Added two previously missing alignment flags that ignore patch offsets.
