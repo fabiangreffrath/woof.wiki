@@ -50,7 +50,6 @@ A container for dynamically positioning child elements. Automatically calculates
 |--|--|--|
 | `x` | integer | The virtual x position of this element.
 | `y` | integer | The virtual y position of this element.
-| `alignment` | bitfield | The alignment of this element's rendered graphics.
 | `conditions` | array of `condition`| A series of conditions to meet to render both this and all child elements. Can be null; an array length of 0 is considered an error condition.
 | `children` | array of `sbarelem`| An array of child elements. Can be null; an array length of 0 is considered an error condition.
 | `horizontal` | boolean | If `true`, child elements are positioned horizontally. Default: `false` (vertical).
@@ -72,7 +71,7 @@ The `graphic`, `face` and `facebg` element types can have an optional `crop` obj
 | `top` | integer | The vertical offset from the patch top edge to begin cropping.
 | `center` | boolean | The `left` and `top` offsets are calculated from the center of the patch.
 
-## New `number` types
+## New number types
 8 - current player’s kills  
 9 - current player’s items  
 10 - current player’s secrets  
@@ -82,7 +81,7 @@ The `graphic`, `face` and `facebg` element types can have an optional `crop` obj
 14 - maximum kills  
 15 - maximum items  
 16 - maximum secrets  
-17 - current player's powerup duration for powerup type specified by **param**  
+17 - current player's powerup duration for type specified by **param**  
 
 ### Powerup types
 0 - invulnerability  
@@ -198,7 +197,15 @@ The concept of a separate HUD no longer exists. All HUD elements are now defined
 | `conditions` | array of `condition`| A series of conditions to meet to render both this and all child elements. Can be null; an array length of 0 is considered an error condition.
 | `children` | array of `sbarelem`| An array of child elements. Can be null; an array length of 0 is considered an error condition.
 
-The component type has following values:
+### Component types
+Classic Doom:
+| Type | Description
+|--|--|
+| `"message"` | Message line
+| `"level_title"` | Level title line
+| `"chat"` | Multiplayer chat
+
+From vaious source ports:
 | Type | Description
 |--|--|
 | `"stat_totals"` | Kills/Secrets/Items totals from DSDA-Doom
@@ -208,13 +215,10 @@ The component type has following values:
 | `"render_stats"` |"IDRATE" cheat from PrBoom+
 | `"command_history"` | Command history from DSDA-Doom
 | `"speedometer"` | Speedometer
-| `"message"` | Message line
 | `"announce_level_title"` | Level name announce line
-| `"chat"` | Multiplayer chat
-| `"level_title"` | Level title line
 
 ## Carousel element
-This is a weapon carousel HUD element compatible with Unity and KEX ports.
+Weapon carousel HUD element compatible with Unity and KEX ports. It always use 320x200 fullscreen virtual resolution.
 
 `carousel`
 |Name|Type|Description
