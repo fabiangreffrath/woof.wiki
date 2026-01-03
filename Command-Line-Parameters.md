@@ -86,13 +86,9 @@ version.
 
 | Parameter | Description |
 | - | - |
-| -bex &lt;files&gt; | Alias to -deh.  |
-| -bexout &lt;filename&gt; | Alias to -dehout.  |
 | -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps.  |
-| -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps. [FG] always rebuild too short blockmaps  |
 | -bsp | Forces rebuilding of nodes.  |
-| -deh &lt;files&gt; | Load the given dehacked/bex patch(es).  |
-| -dehout &lt;filename&gt; | Enables verbose dehacked parser logging.  |
+| -deh &lt;files&gt; | Load the given dehacked/bex patch(es)  |
 | -dumptranmap &lt;alpha&gt; &lt;name&gt; | Dump tranmap lump, given an alpha level (opacity percentage). Valid values are 0 through to 99.  |
 | -force_old_zdoom_nodes | Forces extended (non-GL) ZDoom nodes.  |
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
