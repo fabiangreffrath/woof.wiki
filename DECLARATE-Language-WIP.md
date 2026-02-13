@@ -1,5 +1,7 @@
 # DECLARATE Language
 
+Author of the original [document](https://github.com/Blzut3/Declarate/blob/master/docs/language.md) is Braden "Blzut3" Obrzut.
+
 ## 1 - Introduction
 
 The DECLARATE language is a declarative language for specifying static actor behavior as well as defining sprite animation sequences. It assumes that the engine runs at a constant tic rate and that actions should be performed by the actor on animation state transitions.
@@ -312,7 +314,7 @@ Additionally weapons recognize the following in weaponinfo_t:
 
 **Note:** The select state is known internally as upstate, the deselect as downstate.
 
-# 4.2 - Base Flags
+## 4.2 - Base Flags
 
 * SPECIAL
 * SOLID
