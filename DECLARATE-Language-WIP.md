@@ -65,8 +65,6 @@ The #include directive allows loading text lumps.
 
 >#include *string*
 
-The lump name length is up to 8 characters.
-
 ### 2.3 - Actor Definition
 >*actor-definition*:
 >>*actor-header* { *actor-bodyₒₚₜ* }
@@ -392,9 +390,7 @@ MBF21 flags
 
 # 5. - Code pointers
 
-Code pointer mnemonics must start with "A_". Some code pointers, 
-especially in MBF and later formats, can be optionally parameterized up to 8
-parameters.
+Code pointer mnemonics must start with "A_". Some code pointers, especially in MBF and later formats, can be optionally parameterized.
 
 Doom v1.9 Weapon pointers
 
