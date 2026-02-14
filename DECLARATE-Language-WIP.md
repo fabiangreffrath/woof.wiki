@@ -390,7 +390,7 @@ MBF21 flags
 
 # 5. - Code pointers
 
-Code pointer mnemonics must start with "A_". Some code pointers, especially in MBF and later formats, can be optionally parameterized.
+Some code pointers, especially in MBF and later formats, can be optionally parameterized.
 
 Doom v1.9 Weapon pointers
 
