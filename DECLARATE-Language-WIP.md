@@ -59,6 +59,14 @@ The following identifiers are reserved for language use.
 
 Keywords are case insensitive.
 
+### 2.2.1 - Preprocessor
+
+The #include directive allows loading text lumps.
+
+>#include *string*
+
+The lump name length is up to 8 characters.
+
 ### 2.3 - Actor Definition
 >*actor-definition*:
 >>*actor-header* { *actor-bodyₒₚₜ* }
@@ -164,14 +172,10 @@ A *flag-combo* sets a defined set of flags. These act just as if the flags were 
 >>*state-label* : *state-labels*
 
 >*state-label*:
->>*scope-resolutionₒₚₜ* *state-label-name*
-
->*scope-resolution*:
->>*identifier* ::
+>>*state-label-name*
 
 >*state-label-name*:
->>*identifier*  
->>*identifier* . *state-label-name*
+>>*identifier*
 
 >*sprite-name*:
 >>*identifier*  
@@ -185,12 +189,33 @@ A *flag-combo* sets a defined set of flags. These act just as if the flags were 
 >>*integer*
 
 >*frame-properties*:
->>bright
+>>bright  
+>>fast  
 >>offset ( *integer* , *integer* )
 
 >*codepointer*:
 >>*identifier*  
->>*identifier* ( )
+>>*identifier* ( )  
+>>*identifier* ( *arg-list* )
+
+>*arg-list*:
+>>*arg*  
+>>*arg*, *arg-list*
+
+>*arg*:
+>>*identifier*  
+>>*integer*  
+>>*float*  
+>>*string*  
+>>*flag-list*
+
+>*flag-list*:
+>>*flag*  
+>>*flag* + *flag-list*  
+>>*flag* | *flag-list*
+
+>*flag*:
+>>*identifier*
 
 >*state-flow-specifier*:
 >>goto *state-label* *+ offsetₒₚₜ*  
@@ -202,8 +227,6 @@ The *states-decl* allows for the animation sequences to be defined for the actor
 
 There shall only be one *states-decl* in an actor definition.
 
-The *scope-resolution* in a *state-label* shall only be valid in the context of goto. It shall be the name of one of the parents of the defined actor.
-
 A *state-label* followed by the stop keyword indicates that in the context of this actor the given *state-label-name* will resolve to NULL even if it is defined in the parent. Unless the *scope-resolution* is explicitly provided.
 
 The *sprite-name* shall be exactly four characters long. If a string is used instead of an identifier, only the characters `A-Z`, `a-z`, `0-9`, `_`, `[`, `\`, and `]` are considered valid.
@@ -212,7 +235,7 @@ The *frame-sequence* may be of any length, but may only contain the characters A
 
 If the *frame-sequence* contains more than one character, then the *state* is to be expanded into a sequence of states with all properties identical except for the frame which will be in the order given. The *state-labels* will refer to only the first state in the sequence. The *state-flow-specifier* modifies the flow of only the last state in the sequence.
 
-The *bright* property will make the sprite render at full brightness, ignoring sector lighting. The *offset* property will apply a render offset to the sprite with the given (X, Y) values.
+The *bright* property will make the sprite render at full brightness, ignoring sector lighting. The *fast* property will make the frame take half as long on fast skill levels (used in Doom by the demons). The *offset* property will apply a render offset to the sprite with the given (X, Y) values (used in Doom for weapons).
 
 The *duration* indicates the number of play sim tics that the state is to be held before going to the next state. A duration of -1 indicates infinite, and a duration of 0 indicates that only the codepointer should be executed and the following state should be used immediately. Should there be a 0 duration loop, then the result is undefined.
 
@@ -367,9 +390,9 @@ MBF21 flags
 * RIP
 * FULLVOLSOUNDS
 
-# 5. Action pointers
+# 5. - Code pointers
 
-Action pointer mnemonics must start with "A_". Some action pointers, 
+Code pointer mnemonics must start with "A_". Some code pointers, 
 especially in MBF and later formats, can be optionally parameterized up to 8
 parameters.
 
@@ -463,12 +486,12 @@ MBF Thing pointers
 * A_Detonate
 * A_Mushroom(*float* angle, *float* speed)
 * A_Die
-* A_Spawn(*thing* item, *float* z_pos)
+* A_Spawn(*identifier* item, *float* z_pos)
 * A_Turn(*integer* degrees)
 * A_Face(*integer* degrees)
 * A_Scratch(*integer* damage, *string* sound)
 * A_PlaySound(*string* sound, *boolean* fullvolume)
-* A_RandomJump(*state* state, *integer* probability)
+* A_RandomJump(*identifier* state, *integer* probability)
 * A_LineEffect(*integer* special, *integer* tag)
 * A_BetaSkullAttack
 * A_Stop
@@ -488,21 +511,21 @@ MBF21 Weapon pointers
 
 MBF21 Thing pointers
 
-* A_SpawnObject(*thing* thing, *float* angle, *float* x_ofs, *float* y_ofs, *float* z_ofs, *float* x_vel, *float* y_vel, *float* z_vel)
-* A_MonsterProjectile(*thing* thing, *float* angle, *float* pitch, *float* hoffset, *float* voffset)
+* A_SpawnObject(*identifier* thing, *float* angle, *float* x_ofs, *float* y_ofs, *float* z_ofs, *float* x_vel, *float* y_vel, *float* z_vel)
+* A_MonsterProjectile(*identifier* thing, *float* angle, *float* pitch, *float* hoffset, *float* voffset)
 * A_MonsterBulletAttack(*float* hspread, *float* vspread, *integer* numbullets, *integer* damagebase, *integer* damagedice)
 * A_MonsterMeleeAttack(*integer* damagebase, *integer* damagedice, *string* sound, *float* range)
 * A_RadiusDamage(*integer* damage, *integer* radius)
-* A_NoiseAlert(*state* state, *string* sound)
+* A_NoiseAlert(*identifier* state, *string* sound)
 * A_HealChase(*float* threshold, *float* maxturnangle)
 * A_SeekTracer(*float* threshold, *float* maxturnangle)
 * A_FindTracer(*float* fov, *integer* rangeblocks)
 * A_ClearTracer
-* A_JumpIfHealthBelow(*state* state, *integer* health)
-* A_JumpIfTargetInSight(*state* state, *float* fov)
-* A_JumpIfTargetCloser(*state* state, *float* distance)
-* A_JumpIfTracerInSight(*state* state, *float* fov)
-* A_JumpIfTracerCloser(*state* state, *float* distance)
-* A_JumpIfFlagsSet(*state* state, *flags* flags)
-* A_AddFlags(*flags* flags)
-* A_RemoveFlags(*flags* flags)
+* A_JumpIfHealthBelow(*identifier* state, *integer* health)
+* A_JumpIfTargetInSight(*identifier* state, *float* fov)
+* A_JumpIfTargetCloser(*identifier* state, *float* distance)
+* A_JumpIfTracerInSight(*identifier* state, *float* fov)
+* A_JumpIfTracerCloser(*identifier* state, *float* distance)
+* A_JumpIfFlagsSet(*identifier* state, *flag-list* flags)
+* A_AddFlags(*flag-list* flags)
+* A_RemoveFlags(*flag-list* flags)
