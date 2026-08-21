@@ -122,7 +122,7 @@ version.
 | - | - |
 | -cl &lt;version&gt; | Alias to -complevel.  |
 | -complevel &lt;version&gt; | Emulate a specific version of Doom/Boom/MBF. Valid values are "vanilla", "boom", "mbf", "mbf21".  |
-| -gameversion &lt;version&gt; | Emulate a specific version of Doom. Valid values are "1.9", "ultimate", "final", "chex". Implies -complevel vanilla.  |
+| -gameversion &lt;version&gt; | Emulate a specific version of Doom. Valid values are "1.9", "ultimate", "final", "final2", "chex". Requires -complevel vanilla.  |
 | -setmem &lt;version&gt; | Specify DOS version to emulate for NULL pointer dereference emulation.  Supported versions are: dos622, dos71, dosbox. The default is to emulate DOS 7.1 (Windows 98).  |
 | -spechit &lt;n&gt; | Use the specified magic value when emulating spechit overruns.  |
 | -statdump &lt;filename&gt; | Dump statistics information to the specified file on the levels that were played. The output from this option matches the output from statdump.exe (see ctrlapi.zip in the /idgames archive).  |
