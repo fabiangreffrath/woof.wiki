@@ -89,7 +89,7 @@ version.
 | - | - |
 | -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps.  |
 | -bsp | Forces rebuilding of nodes.  |
-| -deh &lt;files&gt; | Load the given dehacked/bex patch(es)  |
+| -deh &lt;files&gt; | Load the given dehacked/bex patch(es).  |
 | -dumptranmap &lt;alpha&gt; &lt;name&gt; | Dump tranmap lump, given an alpha level (opacity percentage). Valid values are 0 through to 99.  |
 | -force_old_zdoom_nodes | Forces extended (non-GL) ZDoom nodes.  |
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
