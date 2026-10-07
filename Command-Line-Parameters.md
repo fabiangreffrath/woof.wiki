@@ -73,6 +73,7 @@ version.
 | -frags &lt;n&gt; | The -frags option allows you to deathmatch until one player achieves &lt;n&gt; frags, at which time the level ends and scores are displayed. If &lt;n&gt; is not specified the match is to 10 frags.  |
 | -left | Run as the left screen in three screen mode.  |
 | -nodes &lt;n&gt; | Autostart the netgame when n nodes (clients) have joined the server.  |
+| -norollback | Disable rollback netcode.  |
 | -oldsync | Use original network client sync code rather than the improved sync code.  |
 | -port &lt;n&gt; | Use the specified UDP port for communications, instead of the default (2342).  |
 | -privateserver | When running a server, don't register with the global master server. Implies -server.  |
