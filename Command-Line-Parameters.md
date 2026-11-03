@@ -25,6 +25,7 @@ version.
 | Parameter | Description |
 | - | - |
 | -beta | Press beta emulation mode (complevel mbf only).  |
+| -chain_episodes | Completing one episode leads to the next without interruption.  |
 | -coop_spawns | Start single player game with items spawns as in cooperative netgame.  |
 | -dog | Enables a single helper dog.  |
 | -dogs &lt;n&gt; | Overrides the current number of helper dogs, setting it to n.  |
